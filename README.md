@@ -1,2 +1,4 @@
-# vizsgatetelek
-Oszteopátia Vizsgatételek PWA
+# Vizsgatételek Web 0.3
+GitHub Pages: https://minczer.github.io/vizsgatetelek/
+Csak a programfájlokat publikáld. A külön PRIVAT_tananyag.json fájlt ne töltsd GitHubra.
+Google Cloud: Drive API engedélyezése, OAuth web kliens, JavaScript origin https://minczer.github.io (útvonal nélkül). A config.js fájlba a web kliensazonosító és a privát Drive JSON fájl ID-ja kerül. Client secret nem szükséges és nem kerülhet ide. A JSON megosztása csak jogosult személyekkel történjen. A drive.readonly jogosultság korlátozott Google OAuth scope; tesztmódban tesztfelhasználók szükségesek, nyilvános használat esetén ellenőrzésre lehet szükség. A tananyag nem tárolódik tartósan a böngészőben. A helyi haladás eszközönként külön tárolódik. A Drive-videók és PDF-ek saját megosztásuk szerint érhetők el. A PDF-ek pontos oldalszámos Drive megnyitása továbbra sem garantált.
