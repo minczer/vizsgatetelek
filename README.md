@@ -1,0 +1,2 @@
+# vizsgatetelek
+Oszteopátia Vizsgatételek PWA
